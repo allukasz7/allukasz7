@@ -4,7 +4,7 @@
 
 ###  Sobre Mim 
 
-Sou estagiária de Análise e Desenvolvimento de Sistemas, atuando no desenvolvimento de soluções para otimizar a rotina do setor de análise. Atualmente estou no último período de Análise e Desenvolvimento de Sistemas e busco aplicar a tecnologia para resolver problemas reais, automatizar processos e aprimorar processos internos.
+Sou estagiária de Análise de Desenvolvimento de Sistemas, atuando no desenvolvimento de soluções para otimizar a rotina do setor de análise. Atualmente estou no último período de Análise e Desenvolvimento de Sistemas e busco aplicar a tecnologia para resolver problemas reais, automatizar processos e aprimorar processos internos.
 
 Meu maior interesse está na parte estrutural dos sistemas: bancos de dados, desenvolvimento backend, integrações e segurança da informação. Gosto de compreender como o código funciona por trás das aplicações, como os dados são armazenados, protegidos e processados, e de que forma uma arquitetura bem construída contribui para sistemas seguros, eficientes e confiáveis. Tenho especial interesse em Java e em tecnologias voltadas ao desenvolvimento de soluções robustas.
 
