@@ -1,9 +1,9 @@
 
 
 
-# Olá, seja bem-vindo(a) ao meu GitHub! 👾
+# Olá, seja bem-vindo(a) ao meu GitHub! 
 
-### 👩🏻‍💻 Sobre Mim
+###  Sobre Mim
 
 Sou estudante do último período de **Análise e Desenvolvimento de Sistemas**, também curso **Redes de Computadores** e atualmente atuo como estagiária na área de **Análise de Desenvolvimento de Sistemas**.
 
@@ -23,7 +23,7 @@ Acredito que a tecnologia deve ir além da implementação de funcionalidades: e
 
 ---
 
-### 👾🤖 Minhas Habilidades
+###  Minhas Habilidades
 
 <h4 align="left">💻 Desenvolvimento & Banco de Dados</h4>
 
@@ -38,7 +38,7 @@ Acredito que a tecnologia deve ir além da implementação de funcionalidades: e
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
 </p>
 
-<h4 align="left">🛠️ Ferramentas do dia a dia</h4>
+<h4 align="left"> Ferramentas do dia a dia</h4>
 
 <p align="left">
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat" />
@@ -51,7 +51,7 @@ Acredito que a tecnologia deve ir além da implementação de funcionalidades: e
   <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" />
 </p>
 
-<h4 align="left">🧠 Conhecimentos e Experiência</h4>
+<h4 align="left"> Conhecimentos e Experiência</h4>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Análise_de_Sistemas-2E8B57?style=flat" />
@@ -68,7 +68,7 @@ Acredito que a tecnologia deve ir além da implementação de funcionalidades: e
 
 ---
 
-### 📚 Atualmente estudando
+###  Atualmente estudando
 
 - ☕ **Java:** Orientação a Objetos, Backend e Spring Boot
 - 🗄️ **Banco de Dados:** SQL Avançado e Modelagem
