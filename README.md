@@ -5,7 +5,7 @@
 
 ###  Sobre Mim
 
-Sou estudante do último período de **Análise e Desenvolvimento de Sistemas**, também curso **Redes de Computadores** e atualmente atuo como estagiária na área de **Análise de Desenvolvimento de Sistemas**.
+Graduada em **Análise e Desenvolvimento de Sistemas**, também curso **Redes de Computadores** e atualmente atuo como estagiária na área de **Análise de Desenvolvimento de Sistemas**.
 
 Minha atuação envolve análise de problemas técnicos, investigação de comportamentos de sistemas e desenvolvimento de soluções para otimizar processos internos.
 
