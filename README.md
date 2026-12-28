@@ -8,7 +8,7 @@ No dia a dia, investigo bugs e comportamentos de sistemas corporativos analisand
 
 Meu foco está no que acontece por trás das aplicações: **desenvolvimento backend em Java/Spring Boot, APIs REST, bancos de dados, redes e Application Security (AppSec)**.
 
-Curto construir projetos práticos para entender os fundamentos na mão — sem depender de mágica — e aprender como infraestrutura, código e segurança se conectam.
+
 
 ---
 
