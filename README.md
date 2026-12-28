@@ -68,7 +68,7 @@ Curto construir projetos práticos para entender os fundamentos na mão — sem 
 ### 📊 Linguagens mais usadas
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=allukasz7&layout=compact&theme=dark" alt="Linguagens mais usadas" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=allukasz7&layout=compact&theme=dark" alt="Linguagens mais usadas" />
 </p>
 
 ---
